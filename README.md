@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nimsara Mahagedara</h1>
-<h3 align="center">A passionate Software Engineer Sri Lanka</h3>
+<h3 align="center">Software Engineer - Layer 1 Blockchain Architecture and Developer </h3>
 
 - 🔭 I’m currently working at **BotCalm**
 
