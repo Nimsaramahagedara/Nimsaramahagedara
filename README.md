@@ -40,8 +40,6 @@ My blockchain development experience goes beyond smart contracts and dApps. I ha
 - Smart contract development using **Solidity**
 - EVM development using **Hardhat** and **ethers.js**
 
-I have also developed a **custom Layer 1 blockchain engine in Go**, working directly with blockchain core components rather than only interacting with existing chains.
-
 ---
 
 ### 🛠️ Languages & Tools
