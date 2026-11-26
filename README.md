@@ -12,7 +12,7 @@ Software Engineer | Layer 1 Blockchain Architecture & Development
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working as a **Software Engineer at BotCalm**
+- 🔭 Former **Software Engineer at BotCalm**
 - ⛓️ Experienced in **Layer 1 blockchain architecture and development**
 - 🧱 Built blockchain core infrastructure from scratch, including **block production, transaction processing, state management, and persistent storage**
 - ⚡ Experienced with building blockchain systems using **Go**
